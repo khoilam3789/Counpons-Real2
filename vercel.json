@@ -1,5 +1,5 @@
 {
-  "installCommand": "npm ci && npm ci --prefix backend && npm ci --prefix frontend",
+  "installCommand": "npm ci --include=dev && npm ci --prefix backend --include=dev && npm ci --prefix frontend --include=dev",
   "buildCommand": "cd frontend && npm run build",
   "outputDirectory": "frontend/dist",
   "rewrites": [
