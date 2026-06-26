@@ -1,6 +1,6 @@
 {
-  "installCommand": "npm ci && cd backend && npm ci && cd ../frontend && npm ci",
-  "buildCommand": "cd frontend && VITE_API_URL=/api npm run build",
+  "installCommand": "npm ci && npm ci --prefix backend && npm ci --prefix frontend",
+  "buildCommand": "cd frontend && npm run build",
   "outputDirectory": "frontend/dist",
   "rewrites": [
     {
