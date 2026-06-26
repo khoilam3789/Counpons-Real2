@@ -1,0 +1,172 @@
+.blog-container {
+    padding-bottom: 60px;
+    max-width: 1200px;
+}
+
+/* Top Panel */
+.top-content-container .top-panel {
+    position: relative;
+    border-radius: 4px; /* Image border radius seems very small */
+    overflow: hidden;
+    height: 480px;
+}
+.top-panel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.top-panel .bottom-context {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 30px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+    color: white;
+    z-index: 5;
+}
+.top-panel h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: white;
+}
+.top-panel p {
+    font-size: 14px;
+    margin-bottom: 0px;
+    opacity: 0.9;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Grid Items */
+.blog-col {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.content-panel {
+    background: #fff;
+    border-radius: 4px;
+    border: 1px solid #e0e0e0; /* Very faint border */
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-panel .picture {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10; /* Approx ratio in screenshot */
+    overflow: hidden;
+}
+.content-panel .picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Author Section */
+.content-panel .author {
+    display: flex;
+    align-items: center;
+    padding: 12px 14px 4px 14px;
+    position: relative;
+}
+.content-panel .author .avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 10px;
+    flex-shrink: 0;
+    border: 1px solid #111; /* There's a dark stroke around the small avatar */
+}
+.content-panel .author .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.content-panel .author .information {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.content-panel .author .information .name {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 700;
+    color: #111;
+    line-height: 1.2;
+}
+.content-panel .author .information .edit-date {
+    margin: 0;
+    font-size: 10px;
+    color: #777;
+    margin-top: 1px;
+    line-height: 1.2;
+}
+
+/* Blog Info Text */
+.content-panel .blog-info {
+    padding: 8px 14px 16px 14px;
+    flex-grow: 1;
+}
+.content-panel .blog-info .title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 6px;
+    line-height: 1.3;
+}
+.content-panel .blog-info .description {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 0;
+    line-height: 1.4;
+}
+
+/* Text Overrides */
+.text-truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.text-truncate-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Overlays mapping */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10;
+}
+
+/* Categories Btn */
+.category-btn {
+    transition: all 0.2s ease;
+    border-radius: 3px;
+    background: white;
+    border: 1px solid #ddd;
+    color: #333;
+    font-size: 13px;
+    padding: 6px 14px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+}
+.category-btn:hover {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}

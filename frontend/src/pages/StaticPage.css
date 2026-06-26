@@ -1,0 +1,85 @@
+/* Static Page Styling */
+
+.static-page {
+  font-family: 'Inter', sans-serif;
+  color: #334155; /* Slate 700 */
+}
+
+.static-page-article {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+  border-color: #f1f5f9 !important;
+}
+
+.static-content-html {
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+/* Headings */
+.static-content-html h1 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #0f172a; /* Slate 900 */
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 16px;
+  margin-bottom: 30px;
+}
+
+.static-content-html h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1e293b; /* Slate 800 */
+  margin-top: 35px;
+  margin-bottom: 18px;
+}
+
+.static-content-html h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  border-left: 4px solid #198754;
+  padding-left: 12px;
+}
+
+/* Paragraphs and Spacing */
+.static-content-html p {
+  margin-bottom: 20px;
+}
+
+.static-content-html p:last-child {
+  margin-bottom: 0;
+}
+
+/* Lists formatting if any */
+.static-content-html ul, 
+.static-content-html ol {
+  margin-bottom: 20px;
+  padding-left: 24px;
+}
+
+.static-content-html li {
+  margin-bottom: 8px;
+}
+
+/* Highlight elements */
+.static-content-html strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* Responsive adjust */
+@media (max-width: 575.98px) {
+  .static-content-html h1 {
+    font-size: 1.75rem;
+  }
+  
+  .static-content-html h2 {
+    font-size: 1.4rem;
+  }
+  
+  .static-content-html h3 {
+    font-size: 1.15rem;
+  }
+}

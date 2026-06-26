@@ -1,0 +1,48 @@
+.text-truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.group-hover:hover h6 {
+    color: var(--primary-color) !important;
+}
+
+/* Base styles for quill content since it's just raw HTML now */
+.blog-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+}
+.blog-content h2 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+.blog-content h3 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+.blog-content p {
+    margin-bottom: 1.2rem;
+}
+.blog-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    margin: 1.5rem 0;
+}
+.blog-content a {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+.blog-content ul {
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+}
+.blog-content li {
+    margin-bottom: 0.5rem;
+}
