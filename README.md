@@ -14,7 +14,7 @@ Sau khi chạy lệnh khởi tạo dữ liệu mẫu (Seed Data), bạn có th�
 *   **Quyền hạn (Role):** `admin`
 *   **Trạng thái:** `active`
 
----
+---;
 
 ## 🛠️ Yêu Cầu Hệ Thống & Cài Đặt (System Requirements & Setup)
 
